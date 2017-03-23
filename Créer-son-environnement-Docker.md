@@ -61,4 +61,8 @@ Pas de panique ! Il s'agit d'une déclaration de **volume** (d'espace de stockag
 
 Ceci dans le but de ne pas **perdre** nos données (notamment celles qu'on a en base) à chaque fois qu'on relance l'environnement.
 
-// TODO
+Une note importante : Comment notre serveur web fait-il pour communiquer à la base de données ?
+
+Bonne question ! C'est là qu'intervient le mot-clé `links` !
+
+En effet, on va avoir deux containers qui sont totalement isolés qu'il va falloir lier. Grâce à `links`, tout simplement.
