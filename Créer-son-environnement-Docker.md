@@ -14,7 +14,7 @@
             volumes:
                 - "/chemin/vers/dossier/projet:/var/www/html/"
             ports:
-                - "80:80"
+                - "8080:80"
         database:
             image: mysql
             container_name: mysql_dev
@@ -48,6 +48,8 @@ La première occurrence est la suivante : `"/chemin/vers/dossier/projet:/var/www
 
 Cette notation va permettre de "**mapper**" un dossier de votre machine à un dossier "virtuel" du container.
 Ici, on associe le chemin local : `/chemin/vers/dossier/projet` au chemin du container (webserver_dev) : `/var/www/html/`.
+
+> N.B: Le chemin n'est pas forcément absolu, il peut également être relatif.
 
 Ainsi, toutes les modifications que vous effectuez dans votre dossier local sont automatiquement répercutées sur le dossier virtuel du container !
 
