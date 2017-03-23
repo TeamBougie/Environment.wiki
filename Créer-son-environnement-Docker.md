@@ -53,7 +53,7 @@ Ainsi, toutes les modifications que vous effectuez dans votre dossier local sont
 
 La deuxième apparition est : `data-volume:/var/lib/mysql`
 
-Ici, on veut tout simplement lier le dossier /var/lib/mysql du container mysql_dev à `data-volume`.
+Ici, on veut tout simplement lier le dossier `/var/lib/mysql` du container mysql_dev à `data-volume`.
 
 Vous allez me dire, "Eh ! Mais j'ai pas ce dossier à la con sur ma machine, moi !".
 
