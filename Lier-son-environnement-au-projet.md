@@ -1,4 +1,4 @@
-Pour pouvoir récupérer l'environnement de travail à lier à votre code, vous devez modifier le `composer.json` de votre code.
+Pour pouvoir récupérer l'environnement de travail à lier à votre code, vous devez modifier le `composer.json` de votre projet de la sorte :
 
     ...
     "repositories": {
