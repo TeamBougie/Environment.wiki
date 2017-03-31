@@ -9,3 +9,5 @@ Tapez les commandes suivantes
 Modifiez le contenu de `default.conf` avec le contenu du fichier (du même nom) présent [ici](https://github.com/TeamBougie/Environment/blob/master/config/default.conf).
 
 Relancez **nginx** avec la commande `supervisorctl restart nginx` ou bien redémarrez votre container et les changements devraient être effectifs.
+
+RDV sur `http://localhost:8080/app_dev.php`
