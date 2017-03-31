@@ -7,3 +7,5 @@ Tapez les commandes suivantes
 *  `cp default.conf default.conf.old`
 
 Modifiez le contenu de `default.conf` avec le contenu du fichier (du même nom) présent [ici](https://github.com/TeamBougie/Environment/blob/master/config/default.conf).
+
+Relancez **nginx** avec la commande `supervisorctl restart nginx` ou bien redémarrez votre container et les changements devraient être effectifs.
