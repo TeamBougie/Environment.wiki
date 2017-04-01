@@ -6,7 +6,9 @@ Tapez les commandes suivantes
 *  `cd /etc/nginx/sites-available/`
 *  `cp default.conf default.conf.old`
 
-Modifiez le contenu de `default.conf` avec le contenu du fichier (du même nom) présent [ici](https://github.com/TeamBougie/Environment/blob/master/config/default.conf).
+Remplacez le fichier `default.conf` avec [celui-ci](https://github.com/TeamBougie/Environment/blob/master/config/default.conf) grâce à cette commande : 
+
+`cp -f /var/www/html/Environment/config/default.conf .`
 
 Relancez **nginx** avec la commande `supervisorctl restart nginx` ou bien redémarrez votre container et les changements devraient être effectifs.
 
